@@ -1,0 +1,1238 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Las Piñas North National High School</title>
+<style>
+
+/* ================= GENERAL SETTINGS ================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+
+    background: linear-gradient(
+        125deg,
+        #3B0015 0%,
+        #65001F 20%,
+        #A00035 40%,
+        #D41445 55%,
+        #A00030 75%,
+        #680020 90%,
+        #30000F 100%
+    ) !important;
+
+    background-attachment: fixed;
+
+    font-family: Arial, Helvetica, sans-serif;
+    color: #44343A;
+    line-height: 1.7;
+}
+
+/* ================= HEADER ================= */
+
+body > table:first-of-type {
+    background: linear-gradient(
+        120deg,
+        #30000F 0%,
+        #580018 25%,
+        #8B0028 50%,
+        #B50035 75%,
+        #D41445 100%
+    ) !important;
+
+    border: none;
+    padding: 35px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+body > table:first-of-type img {
+    border-radius: 50%;
+    border: 4px solid #F5C542;
+    object-fit: cover;
+}
+
+body > table:first-of-type font {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ================= NAVIGATION ================= */
+
+body > table:nth-of-type(2) {
+    background-color: #FFFFFF !important;
+    border: none;
+    border-collapse: collapse;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+body > table:nth-of-type(2) td {
+    border: none;
+    padding: 16px 10px;
+    transition: 0.3s;
+}
+
+body > table:nth-of-type(2) td:hover {
+    background-color: #F9E8ED;
+    border-bottom: 4px solid #C18A32;
+}
+
+body > table:nth-of-type(2) a {
+    text-decoration: none;
+    color: #70001C;
+    font-weight: bold;
+    font-size: 14px;
+    letter-spacing: 0.7px;
+}
+
+body > table:nth-of-type(2) a:hover {
+    color: #A83250;
+}
+
+/* ================= ANNOUNCEMENT ================= */
+
+marquee {
+    padding: 14px;
+    background-color: #FFF2D5 !important;
+    color: #765000;
+    font-weight: bold;
+    border-top: 2px solid #E4B84E;
+    border-bottom: 2px solid #E4B84E;
+}
+
+/* ================= CONTENT SECTIONS ================= */
+
+body > table:not(:first-of-type):not(:nth-of-type(2)):not(:last-of-type) {
+    background-color: white;
+    border: none !important;
+    border-radius: 14px;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin-top: 25px;
+    margin-bottom: 30px;
+    box-shadow: 0 5px 18px rgba(88,0,24,0.08);
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+body > table:not(:first-of-type):not(:nth-of-type(2)):not(:last-of-type):hover {
+    box-shadow: 0 8px 25px rgba(88,0,24,0.15);
+}
+
+body > table[id] {
+    scroll-margin-top: 90px;
+}
+
+/* ================= HEADINGS ================= */
+
+h1, h2, h3 {
+    color: #70001C;
+}
+.drr {
+    color: orange;
+}
+.kirky{
+    color: maroon;
+}
+.mpclb{
+    color: violet;
+}
+.tleclub{
+    color: #1fd655;
+}
+.eng{
+   color: #87CEEB;
+}
+h2 {
+    color: #800020;
+    border-bottom: 3px solid #F5C542;
+    display: inline-block;
+    padding-bottom: 6px;
+}
+
+hr {
+    border: none;
+    height: 2px;
+    background: linear-gradient(
+        to right,
+        #580018,
+        #E84A78,
+        #F5C542,
+        transparent
+    );
+    margin: 25px 0;
+}
+
+p {
+    margin-bottom: 18px;
+}
+
+/* ================= IMAGES ================= */
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+body > table img:not(:first-of-type) {
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+}
+
+/* ================= LISTS ================= */
+
+ol, ul {
+    line-height: 2;
+    width: 100%;
+    margin: 0 18px;
+    padding: 14px 24px 14px 48px;
+    background: #800000;
+    border-left: 4px solid #f2b705;
+    border-radius: 8px;
+    color: #fff3e0;
+    text-align: left;
+}
+
+li {
+    padding-left: 5px;
+}
+
+li::marker {
+    color: #A83250;
+    font-weight: bold;
+}
+
+/* ================= ACTIVITIES TABLE ================= */
+
+#activities {
+    border-collapse: collapse;
+    overflow: hidden;
+}
+
+#activities td,
+#activities th {
+    border: 1px solid #EAD5DC;
+    padding: 15px;
+    text-align: left;
+}
+
+#activities th {
+    background: linear-gradient(
+        120deg,
+        #380010 0%,
+        #800020 45%,
+        #D4145A 100%
+    );
+    color: white;
+}
+
+#activities tr:nth-child(even) {
+    background-color: #F9E8ED;
+}
+
+#activities tr:hover {
+    background-color: #FFF2D5;
+    transition: 0.2s;
+}
+
+/* ================= HANDBOOK ================= */
+
+embed {
+    max-width: 100%;
+    border: 3px solid #EAD5DC;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+/* ================= IFRAME ================= */
+
+iframe {
+    max-width: 100%;
+    border: 3px solid #EAD5DC;
+    border-radius: 10px;
+    background-color: white;
+}
+
+/* ================= EDUCATIONAL LINKS ================= */
+
+#links a {
+    display: inline-block;
+    color: #800020;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    background-color: #F9E8ED;
+    transition: 0.3s;
+}
+
+#links a:hover {
+    background-color: #800020;
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* ================= INQUIRY FORM ================= */
+
+form {
+    width: 100%;
+    max-width: 550px;
+    margin: auto;
+    text-align: left;
+}
+
+form label,
+form b {
+    color: #70001C;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 13px;
+    margin-top: 7px;
+    border: 2px solid #EAD5DC;
+    border-radius: 8px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    background-color: #FFF9FA;
+    transition: 0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #A83250;
+    box-shadow: 0 0 7px rgba(168,50,80,0.2);
+}
+
+textarea {
+    resize: vertical;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    accent-color: #800020;
+    margin-right: 7px;
+}
+
+input[type="submit"],
+input[type="reset"] {
+    padding: 13px 24px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+input[type="submit"] {
+    background: linear-gradient(
+        120deg,
+        #380010,
+        #A00040,
+        #E84A78
+    );
+    color: white;
+}
+
+input[type="submit"]:hover {
+    background: #580018;
+    transform: translateY(-2px);
+}
+
+input[type="reset"] {
+    background-color: #F5C542;
+    color: #493600;
+}
+
+input[type="reset"]:hover {
+    background-color: #E6AE16;
+}
+
+/* ================= FOOTER ================= */
+
+body > table:last-of-type {
+    background: linear-gradient(
+        120deg,
+        #380010 0%,
+        #800020 35%,
+        #C2185B 70%,
+        #E84A78 100%
+    ) !important;
+
+    border: none;
+    margin-top: 40px;
+    padding: 30px;
+    color: white;
+}
+
+body > table:last-of-type td {
+    color: white;
+}
+
+/* ================= RESPONSIVE DESIGN ================= */
+
+@media screen and (max-width: 768px) {
+
+    body > table:nth-of-type(2) td {
+        padding: 10px 5px;
+    }
+
+    body > table:nth-of-type(2) a {
+        font-size: 11px;
+    }
+
+    body > table:not(:first-of-type):not(:nth-of-type(2)) {
+        width: 95% !important;
+    }
+
+    #activities {
+        font-size: 12px;
+    }
+
+    #activities td,
+    #activities th {
+        padding: 8px;
+    }
+
+    embed,
+    iframe {
+        width: 100%;
+    }
+   }
+
+</style>
+</head>
+
+<body bgcolor="#F4F6F9">
+
+<!-- ================= HEADER ================= -->
+
+<table width="100%" bgcolor="#003B73" cellpadding="20">
+<tr>
+<td align="center">
+
+<img src="lp2.jfif"
+     alt="School Logo"
+     width="100"
+     height="100">
+
+<br><br>
+
+<font color="white" size="6">
+<b>Las Piñas North National High School</b>
+</font>
+
+<br>
+
+<font color="white" size="3">
+Las Piñas City, Philippines
+</font>
+
+</td>
+</tr>
+</table>
+
+
+<!-- ================= NAVIGATION ================= -->
+
+<table width="100%" bgcolor="white" border="1" cellpadding="12">
+<tr align="center">
+
+<td><a href="#introduction">ABOUT</a></td>
+<td><a href="#vision">VISION & MISSION</a></td>
+<td><a href="#programs">PROGRAMS</a></td>
+<td><a href="#activities">ACTIVITIES</a></td>
+<td><a href="#handbook">HANDBOOK</a></td>
+<td><a href="#links">LINKS</a></td>
+<td><a href="#inquiry">INQUIRY</a></td>
+</tr>
+</table>
+
+
+<!-- ================= ANNOUNCEMENT ================= -->
+
+<marquee
+    behavior="alternate"
+    direction="right"
+    bgcolor="#E8F5E9"
+    scrollamount="5">
+
+    📚 ✏️ 🎓 Welcome to Las Piñas North National High School! 📖 🏫
+    Learn • Lead • Achieve 🌟
+    Stay updated with our school activities and programs! 🎒 📐
+
+</marquee>
+
+<br>
+
+
+<!-- ================= SCHOOL INTRODUCTION ================= -->
+
+<table id="introduction"
+       width="90%"
+       align="center"
+       bgcolor="white"
+       border="1"
+       cellpadding="25">
+
+<tr>
+<td>
+
+<center>
+
+<font face="Arial" size="7">
+<p>
+<b>Welcome to Las Piñas North National High School!</b>
+</p>
+</font>
+
+<h2>
+<b><u>What is our school about?</u></b>
+</h2>
+
+<br>
+
+<font face="Arial" size="4">
+
+<p>
+Here situated in the heart of Las Piñas City, our school serves
+as a nurturing ground for young minds, empowering students to
+reach their full potential and become responsible, globally
+competitive citizens.
+</p>
+
+<p>
+Guided by the Department of Education's core values:
+<b>Maka-Diyos, Makatao, Makabayan, at Makakalikasan</b>,
+our dedicated faculty and staff work tirelessly to create a
+safe, inclusive, and innovative environment where every learner
+can thrive.
+</p>
+
+<p>
+Whether you are a student embarking on your high school journey,
+a parent seeking a supportive community for your child, or a
+visitor wanting to learn more about us, we gladly invite you
+to our website and discover the unique spirit, achievements,
+and programs that make our school a beacon of quality education.
+</p>
+
+</font>
+
+<hr>
+
+<h2>
+<b><u>History of the School</u></b>
+</h2>
+
+<font face="Arial" size="4">
+
+<p>
+Las Piñas North National High School originally began as a local
+municipal school extension known as Las Piñas North Municipal
+High School. It was established to address the growing demand
+for secondary education in Barangay Pulanglupa Dos and nearby
+communities.
+</p>
+
+<p>
+On March 3, 1997, under the 10th Congress of the Republic of
+the Philippines, the school achieved major structural growth
+through legislative action. Republic Act No. 8259 officially
+converted the local municipal campus into an independent,
+nationalized high school, renaming it to Las Piñas North
+National High School.
+</p>
+
+<p>
+This conversion granted the campus its own direct funding from
+the national budget, leading to improved building facilities
+and expanded academic offerings.
+</p>
+
+</font>
+
+</center>
+
+</td>
+</tr>
+</table>
+
+<br>
+
+
+<!-- ================= SCHOOL BUILDING ================= -->
+
+<table width="90%"
+       align="center"
+       bgcolor="white"
+       border="1"
+       cellpadding="20">
+
+<tr>
+<td align="center">
+
+<font face="Arial" color="#003B73" size="6">
+<h3>Our School</h3>
+</font>
+
+<br><br>
+
+<img src="lp.jfif"
+     alt="Las Piñas North National High School Building"
+     width="500">
+
+</td>
+</tr>
+</table>
+
+<br>
+
+
+<!-- ================= VISION AND MISSION ================= -->
+
+<table id="vision"
+       width="90%"
+       align="center"
+       bgcolor="white"
+       border="1"
+       cellpadding="25">
+
+<tr>
+<td>
+
+<center>
+
+<font face="Arial" color="#003B73" size="6">
+<h3>VISION</h3>
+</font>
+
+<hr>
+
+<font face="Arial" size="4">
+
+<p>
+We dream of Filipinos who passionately love their country and
+whose values and competencies enable them to realize their full
+potential and contribute meaningfully to building the nation.
+</p>
+
+</font>
+
+<hr>
+
+<font face="Arial" color="#003B73" size="6">
+<h3>MISSION</h3>
+</font>
+
+<hr>
+
+<font face="Arial" size="4">
+
+<p>
+To protect and promote the right of every Filipino to quality,
+equitable, culture-based, and complete basic education where:
+</p>
+
+<ul align="left">
+
+<li>
+Students learn in a child-friendly, gender-sensitive, safe,
+and motivating environment.
+</li>
+
+<li>
+Teachers facilitate learning and constantly nurture every learner.
+</li>
+
+<li>
+Administrators and staff ensure an enabling and supportive
+environment for effective learning to happen.
+</li>
+
+<li>
+Family, community, and other stakeholders are actively engaged
+and share responsibility for developing lifelong learners.
+</li>
+
+</ul>
+
+<hr>
+
+<!-- ================= CORE VALUES ================= -->
+
+<center>
+
+<font face="Arial" color="#003B73" size="5">
+<h3>CORE VALUES</h3>
+</font>
+
+<br><br>
+
+<font face="Arial" size="4">
+<b>
+Maka-Diyos ✦ Maka-tao ✦ Makakalikasan ✦ Makabansa
+</b>
+</font>
+
+</center>
+
+</center>
+
+</td>
+</tr>
+</table>
+
+<br>
+
+
+<!-- ================= SCHOOL PROGRAMS ================= -->
+
+<table id="programs"
+       width="90%"
+       align="center"
+       bgcolor="white"
+       border="1"
+       cellpadding="25">
+
+<tr>
+<td>
+
+<center>
+
+<font face="Arial" color="#003B73" size="6">
+<h3>School Programs</h3>
+</font>
+
+<hr>
+
+<font face="Arial" size="4">
+
+<ol align="left">
+
+<li>Fire Drills Program</li>
+<li>National Reading Program</li>
+<li>Teacher Month Program</li>
+<li>Nutrition Month Program</li>
+<li>Open High School Program</li>
+<li>Supreme Secondary Learner Government (SSLG) Program</li>
+<li>Sports Development Program</li>
+
+</ol>
+
+</font>
+
+</center>
+
+</td>
+</tr>
+</table>
+
+<br>
+
+
+<!-- ================= SCHOOL ACTIVITIES ================= -->
+
+<table id="activities"
+       width="90%"
+       align="center"
+       bgcolor="white"
+       border="1"
+       cellpadding="12"
+       cellspacing="0">
+
+<tr>
+<td colspan="4" align="center">
+
+<font face="Arial" color="#003B73" size="6">
+<h3>School Activities Schedule</h3>
+</font>
+
+</td>
+</tr>
+
+<tr bgcolor="#003B73">
+
+<th>
+<font color="white">Activity</font>
+</th>
+
+<th>
+<font color="white">Date</font>
+</th>
+
+<th>
+<font color="white">Time</font>
+</th>
+
+<th>
+<font color="white">Person Responsible</font>
+</th>
+
+</tr>
+
+<tr>
+<td>Nationwide School Safety / Earthquake Drill</td>
+<td>September 3, 2026</td>
+<td>9:00 AM / Morning session</td>
+<td>School DRRM Coordinator and Teachers</td>
+</tr>
+
+<tr>
+<td>Brigada Eskwela (School Maintenance Week)</td>
+<td>June / July 2026</td>
+<td>8:00 AM – 4:00 PM</td>
+<td>Brigada Eskwela Coordinator, PTA Officers, and Teacher Volunteers</td>
+</tr>
+
+<tr>
+<td>Opening of Classes & School Readiness Monitoring</td>
+<td>June 9, 2026</td>
+<td>7:00 AM onwards</td>
+<td>School Principal, Administrative Staff, and Division Monitoring Officials</td>
+</tr>
+
+<tr>
+<td>Homeroom Parent-Teacher Association (HPTA) Meeting & Orientation</td>
+<td>First month of the semester</td>
+<td>1:00 PM – 4:00 PM</td>
+<td>Adviser Teachers and HPTA Officers</td>
+</tr>
+
+<tr>
+<td>Co-curricular Club and Youth Organization Orientation</td>
+<td>July / August 2026</td>
+<td>3:00 PM – 5:00 PM</td>
+<td>YES-O Advisers, SSLG Officers, and Club Advisers</td>
+</tr>
+
+</table>
+
+<br>
+
+
+<!-- ================= HANDBOOK ================= -->
+
+<table id="handbook"
+       width="90%"
+       align="center"
+       bgcolor="white"
+       border="1"
+       cellpadding="25">
+
+<tr>
+<td align="center">
+
+<font face="Arial" color="#003B73" size="6">
+<h3>Student Handbook</h3>
+</font>
+
+<hr>
+
+<p>
+Read or view the Las Piñas North National High School Student Handbook below.
+</p>
+
+<embed src="LPNNHS_Complete_Handbook.pdf"
+       type="application/pdf"
+       width="600"
+       height="500">
+
+</td>
+</tr>
+</table>
+
+<br>
+
+
+<!-- ================= SCHOOL INFORMATION ================= -->
+
+<table width="90%"
+       align="center"
+       bgcolor="white"
+       border="1"
+       cellpadding="25">
+
+<tr>
+<td align="center">
+
+<font face="Arial" color="#003B73" size="6">
+<h3>School Information</h3>
+</font>
+
+<hr>
+
+<iframe src="(THIS IS NOT THE MAIN WEBPAGE).html"
+        width="700"
+        height="400"
+        title="Las Piñas North National High School Information">
+</iframe>
+
+</td>
+</tr>
+</table>
+
+<br>
+
+
+<!-- ================= EDUCATIONAL WEBSITES ================= -->
+
+<table id="links"
+       width="90%"
+       align="center"
+       bgcolor="white"
+       border="1"
+       cellpadding="25">
+
+<tr>
+<td align="center">
+
+<font face="Arial" color="#003B73" size="6">
+<h3>Educational Websites</h3>
+</font>
+
+<hr>
+
+<font face="Arial" size="4">
+
+<p>
+<a href="https://www.education.com/" target="_blank">
+Education.com
+</a>
+</p>
+
+<p>
+<a href="https://www.khanacademy.org/" target="_blank">
+Khan Academy
+</a>
+</p>
+
+</font>
+
+</td>
+</tr>
+</table>
+
+<br>
+
+
+<!-- ================= STUDENT INQUIRY FORM ================= -->
+
+<table id="inquiry"
+       width="90%"
+       align="center"
+       bgcolor="white"
+       border="1"
+       cellpadding="25">
+
+<tr>
+<td>
+
+<center>
+
+<font face="Arial" color="#003B73" size="6">
+<h3>📝 Student Inquiry Form</h3>
+</font>
+
+<hr>
+
+<form>
+
+<label for="fullname">
+<b>Full Name:</b>
+</label>
+
+<br>
+
+<input type="text"
+       id="fullname"
+       name="fullname"
+       placeholder="Enter your full name">
+
+<br><br>
+
+
+<label for="grade">
+<b>Grade Level:</b>
+</label>
+
+<br>
+
+<select id="grade" name="grade">
+
+<option value="">
+Select Grade Level
+</option>
+
+<option value="7">Grade 7</option>
+<option value="8">Grade 8</option>
+<option value="9">Grade 9</option>
+<option value="10">Grade 10</option>
+
+</select>
+
+<br><br>
+
+
+<label for="email">
+<b>Email Address:</b>
+</label>
+
+<br>
+
+<input type="email"
+       id="email"
+       name="email"
+       placeholder="Enter your email">
+
+<br><br>
+
+
+<b>Preferred Contact Method:</b>
+
+<br>
+
+<input type="radio"
+       name="contact"
+       value="email">
+Email
+
+<input type="radio"
+       name="contact"
+       value="phone">
+Phone
+
+<br><br>
+
+
+<b>Concern Type:</b>
+
+<br>
+
+<input type="checkbox"
+       name="concern"
+       value="enrollment">
+Enrollment
+
+<br>
+
+<input type="checkbox"
+       name="concern"
+       value="school-information">
+School Information
+
+<br>
+
+<input type="checkbox"
+       name="concern"
+       value="activities">
+School Activities
+
+<br><br>
+
+
+<label for="date">
+<b>Preferred Date:</b>
+</label>
+
+<br>
+
+<input type="date"
+       id="date"
+       name="date">
+
+<br><br>
+
+
+<label for="inquiry">
+<b>Your Inquiry:</b>
+</label>
+
+<br>
+
+<textarea id="inquiry"
+          name="inquiry"
+          rows="5"
+          cols="40"
+          placeholder="Type your question here..."></textarea>
+
+<br><br>
+
+<input type="submit"
+       value="Submit Inquiry">
+
+<input type="reset"
+       value="Clear">
+
+</form>
+
+</center>
+
+</td>
+</tr>
+</table>
+
+<br>
+
+
+<!-- ================= SCHOOL INFORMATION ================= -->
+
+<table width="90%"
+       align="center"
+       bgcolor="white"
+       border="1"
+       cellpadding="25">
+
+<tr>
+<td align="center">
+
+<font face="Arial" color="#003B73" size="6">
+<h3 class="kirky">School Clubs and Organizations</h3>
+<h2 class="drr">DRR<h2>
+</font>
+
+<hr>
+
+<iframe src="School_SDRRM_Internal_CSS.html"
+        width="1400"
+        height="800"
+        title="Las Piñas North National High School Information">
+</iframe>
+
+</td>
+</tr>
+</table>
+
+<br>
+
+
+
+
+
+<!-- ================= SCHOOL INFORMATION ================= -->
+
+<table width="90%"
+       align="center"
+       bgcolor="white"
+       border="1"
+       cellpadding="25">
+
+<tr>
+<td align="center">
+
+<font face="Arial" color="#003B73" size="6">
+<h2 class="mpclb">MAPEH CLUB<h2>
+</font>
+
+<hr>
+
+<iframe src="cssmapeh.html"
+        width="1400"
+        height="800"
+        title="Las Piñas North National High School Information">
+</iframe>
+
+</td>
+</tr>
+</table>
+
+<br>
+
+
+
+
+<table width="90%" align="center" bgcolor="white" border="1" cellpadding="25">
+      <tr>
+        <td align="center">
+           <font face="Arial" size="6">
+
+          <h2 class="tleclub">TLE CLUB</h2>
+          <hr>
+          <iframe src="TLE-CLUB-WEBPAGE.html"
+                  width="1400"
+                  height="800"
+                  title="Las Piñas North National High School Information">
+          </iframe>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
+
+
+
+<table width="90%"
+       align="center"
+       bgcolor="white"
+       border="1"
+       cellpadding="25">
+
+<tr>
+<td align="center">
+
+<font face="Arial" color="#003B73" size="6">
+<h2 class="eng">ENGLISH CLUB<h2>
+</font>
+
+<hr>
+
+<iframe src="English-Club-Group-4.html"
+        width="1400"
+        height="800"
+        title="Las Piñas North National High School Information">
+</iframe>
+
+</td>
+</tr>
+</table>
+
+<br>
+
+<!-- ================= FOOTER ================= -->
+
+<table width="100%"
+       bgcolor="#003B73"
+       cellpadding="20">
+
+<tr>
+<td align="center">
+
+<font color="white" size="3">
+
+<b>Las Piñas North National High School</b>
+
+<br>
+
+Las Piñas City, Philippines
+
+<br><br>
+
+© 2026 LPNNHS | School Webpage
+
+</font>
+
+</td>
+</tr>
+</table>
+
+
+
+
+</body>
+</html>

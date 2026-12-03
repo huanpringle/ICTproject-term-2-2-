@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SCHOOL SDRRM WEBSITE</title>
+
+    <!-- INTERNAL CSS -->
+    <style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FFF4DC;
+    color: #333333;
+    margin: 0;
+    padding: 0;
+}
+
+main {
+    width: 90%;
+    margin: 20px auto;
+    padding: 10px;
+}
+
+.content-section {
+    background-color: white;
+    margin: 20px 0;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.header {
+    background-color: #F04424;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+.header h1 {
+    font-size: 35px;
+}
+
+.school-logo {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    border: 4px solid #FFC928;
+}
+
+.navbar {
+    background-color: #9F281B;
+    text-align: center;
+    padding: 15px;
+}
+
+.content-section h2 {
+    color: #F04424;
+    text-align: center;
+    border-bottom: 3px solid #FFC928;
+    padding-bottom: 10px;
+}
+
+.content-section h3 {
+    color: #9F281B;
+}
+
+a {
+    color: #F04424;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #FF7900;
+    text-decoration: underline;
+}
+
+.navbar a {
+    color: white;
+    padding: 10px;
+}
+
+ul {
+    list-style-type: square;
+    padding-left: 30px;
+}
+
+.reminder-list li {
+    background-color: #FFF0E5;
+    border-left: 5px solid #F04424;
+    padding: 12px;
+    margin: 10px 0;
+}
+
+.procedure-list li {
+    background-color: #FFF8D9;
+    border-left: 5px solid #FF7900;
+    padding: 12px;
+    margin: 10px 0;
+}
+
+.website-list li {
+    background-color: #FFF0E5;
+    padding: 12px;
+    margin: 10px 0;
+    border-left: 5px solid #FF7900;
+}
+
+.fa-solid {
+    font-size: 20px;
+    margin-right: 8px;
+}
+
+.content-section h2 i {
+    color: #FF7900;
+}
+
+.reminder-list li i {
+    color: #F04424;
+}
+
+.website-list li i {
+    color: #F04424;
+}
+
+.announcement {
+    background-color: #FFF0E5;
+    border: 2px solid #F04424;
+    padding: 15px;
+    margin: 20px 0;
+}
+
+.announcement h2 {
+    color: #9F281B;
+}
+
+marquee {
+    background-color: #FFC928;
+    color: #9F281B;
+    padding: 10px;
+    font-weight: bold;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #F04424;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    border: 1px solid #cccccc;
+    padding: 10px;
+    text-align: center;
+}
+
+.table-category td {
+    background-color: #9F281B;
+    color: white;
+    font-weight: bold;
+}
+
+.pdf-container,
+.iframe-container {
+    width: 100%;
+    margin: 20px 0;
+}
+
+.iframe-container {
+    border: 3px solid #FF7900;
+}
+
+.survey-form {
+    background-color: #FFF8D9;
+    padding: 20px;
+    border: 2px solid #FF7900;
+}
+
+.survey-form input,
+.survey-form textarea {
+    padding: 10px;
+    margin: 8px 0;
+}
+
+.survey-form button {
+    background-color: #F04424;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+.survey-form button:hover {
+    background-color: #9F281B;
+}
+
+.footer {
+    background-color: #9F281B;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.footer h3 {
+    font-size: 24px;
+}
+
+.copyright {
+    border-top: 1px solid white;
+    padding-top: 10px;
+}
+
+@media screen and (max-width: 768px) {
+    .header h1 {
+        font-size: 28px;
+    }
+
+    main {
+        width: 95%;
+    }
+
+    .navbar a {
+        display: inline-block;
+        padding: 8px;
+    }
+
+    th, td {
+        font-size: 12px;
+        padding: 8px;
+    }
+}
+
+    </style>
+
+    <!-- FONT AWESOME ICONS -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- HEADER: SDRRM TITLE AND LOGO -->
+    <header class="header">
+
+        <img src="SDRRM.jfif" class="school-logo">
+
+        <h1>SCHOOL SDRRM</h1>
+
+        <h2>School Disaster Risk Reduction and Management</h2>
+
+        <p>Stay Safe, Stay Prepared, Save Lives!</p>
+
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <a href="#introduction">Introduction</a>
+        <a href="#reminders">Reminders</a>
+        <a href="#procedures">Procedures</a>
+        <a href="#contacts">Contacts</a>
+        <a href="#preparedness">PDF Guide</a>
+        <a href="#evacuation">Evacuation</a>
+        <a href="#websites">Websites</a>
+        <a href="#survey">Survey</a>
+    </nav>
+
+    <main>
+
+        <!-- INTRODUCTION TO SDRRM -->
+        <section id="introduction" class="content-section">
+
+            <h2>
+                <i class="fa-solid fa-school"></i>
+                Introduction to SDRRM
+            </h2>
+
+            <p>
+                Disasters can happen anytime, whether it is an
+                <strong>earthquake, typhoon, flood, fire,
+                or other emergencies.</strong>
+            </p>
+
+            <p>
+                This is why <strong>School Disaster Risk
+                Reduction and Management (SDRRM)</strong>
+                is important.
+            </p>
+
+            <p>
+                It helps students, teachers, and other school
+                personnel learn how to prepare for disasters,
+                respond properly during emergencies, and
+                recover afterward.
+            </p>
+
+            <p>
+                Through SDRRM, everyone in the school
+                community can work together to keep the
+                school safe and reduce the possible risks
+                and effects of disasters.
+            </p>
+
+        </section>
+
+
+        <!-- EMERGENCY REMINDERS -->
+        <section id="reminders" class="content-section">
+
+            <h2>
+                <i class="fa-solid fa-triangle-exclamation"></i>
+                Emergency Reminders
+            </h2>
+
+            <ul class="reminder-list">
+
+                <li>
+                    <i class="fa-solid fa-door-open"></i>
+                    <strong>Know your nearest exit</strong>
+                    and assembly area at all times.
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-kit-medical"></i>
+                    Keep your <strong>emergency kit ready</strong>
+                    - water, food, flashlight, whistle,
+                    and first aid supplies.
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-phone"></i>
+                    Save <strong>emergency numbers</strong>
+                    and keep your phone charged.
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-elevator"></i>
+                    <strong>Never use elevators</strong>
+                    during earthquakes or fires.
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-person-chalkboard"></i>
+                    Follow all instructions from
+                    <strong>teachers and the SDRRM team.</strong>
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-heart"></i>
+                    <strong>Stay calm.</strong>
+                    Do not run or push. Help others when safe.
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+                    Stay away from windows, falling objects,
+                    and dangling electrical wires.
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-bullhorn"></i>
+                    <strong>Report hazards immediately</strong>
+                    such as broken glass, leaks, or blocked exits.
+                </li>
+
+            </ul>
+
+        </section>
+
+
+        <!-- SAFETY ANNOUNCEMENT -->
+        <section class="announcement">
+
+            <h2>
+                <i class="fa-solid fa-bell"></i>
+                Safety Announcement
+            </h2>
+
+            <marquee behavior="scroll" direction="left">
+                ⚠️ SAFETY ANNOUNCEMENT: Please remain vigilant,
+                follow all posted safety protocols, listen to
+                your teachers, and report any hazards immediately!
+            </marquee>
+
+        </section>
+
+
+        <!-- DISASTER PREPAREDNESS PROCEDURES -->
+        <section id="procedures" class="content-section">
+
+            <h2>
+                <i class="fa-solid fa-shield-halved"></i>
+                Disaster Preparedness Procedures
+            </h2>
+
+            <ol class="procedure-list">
+
+                <li>
+                    <strong>Earthquake:</strong>
+                    DUCK, COVER, AND HOLD. Protect your head
+                    and neck. Stay away from windows and heavy
+                    objects. Evacuate when shaking stops and
+                    authorities say it is safe.
+                </li>
+
+                <li>
+                    <strong>Fire:</strong>
+                    Sound the alarm and evacuate using the
+                    stairs. Never use elevators. Stay low
+                    if there is smoke and proceed to the
+                    designated safe area.
+                </li>
+
+                <li>
+                    <strong>Typhoon:</strong>
+                    Monitor official weather updates.
+                    Secure loose items and follow school
+                    instructions regarding class suspension
+                    and evacuation.
+                </li>
+
+                <li>
+                    <strong>Flood:</strong>
+                    Avoid floodwaters. Move to higher ground
+                    or designated evacuation areas when
+                    instructed. Never walk or drive through
+                    flowing floodwater.
+                </li>
+
+                <li>
+                    <strong>Evacuation:</strong>
+                    Follow marked evacuation routes,
+                    assist classmates when safe, report
+                    to the assembly point, and wait for
+                    the official all-clear.
+                </li>
+
+            </ol>
+
+        </section>
+
+
+        <!-- EMERGENCY CONTACT DIRECTORY -->
+        <section id="contacts" class="content-section">
+
+            <h2>
+                <i class="fa-solid fa-phone-volume"></i>
+                Emergency Contact Directory
+            </h2>
+
+            <p class="section-description">
+                Keep these emergency contacts accessible.
+                Confirm local school and community numbers
+                before an emergency.
+            </p>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Service / Organization</th>
+                            <th>Contact Number</th>
+                            <th>Availability</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr class="table-category">
+                            <td colspan="3">
+                                Primary Emergency Services
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>National Emergency Hotline</td>
+                            <td>911</td>
+                            <td>24/7</td>
+                        </tr>
+
+                        <tr>
+                            <td>Local Police Department</td>
+                            <td>Insert verified local number</td>
+                            <td>Verify locally</td>
+                        </tr>
+
+                        <tr>
+                            <td>Fire Department</td>
+                            <td>Insert verified local number</td>
+                            <td>Verify locally</td>
+                        </tr>
+
+                        <tr>
+                            <td>Ambulance / Medical Emergency</td>
+                            <td>Insert verified local number</td>
+                            <td>Verify locally</td>
+                        </tr>
+
+                        <tr class="table-category">
+                            <td colspan="3">
+                                Disaster Management and Support
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Local Disaster Risk Reduction Office</td>
+                            <td>Insert verified local number</td>
+                            <td>Verify locally</td>
+                        </tr>
+
+                        <tr>
+                            <td>School SDRRM Coordinator</td>
+                            <td>Insert school contact number</td>
+                            <td>School hours</td>
+                        </tr>
+
+                        <tr>
+                            <td>Philippine Red Cross</td>
+                            <td>143</td>
+                            <td>Verify availability</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- EMERGENCY PREPAREDNESS PDF -->
+        <section id="preparedness" class="content-section">
+
+            <h2>
+                <i class="fa-solid fa-file-pdf"></i>
+                Emergency Preparedness Guide
+            </h2>
+
+            <p>
+                Read our emergency preparedness guide to learn
+                important safety procedures before, during,
+                and after disasters.
+            </p>
+
+            <div class="pdf-container">
+
+
+
+<iframe 
+    src="https://franklinem.org/evacuation-levels/" 
+    width="100%" 
+    height="600" 
+    style="border: none;"
+    title="Franklin County Evacuation Levels">
+    Your browser does not support embedded pages.
+    <a href="https://franklinem.org/evacuation-levels/" target="_blank" rel="noopener noreferrer">
+        Click here to view Emergency Evacuation Levels directly.
+    </a>
+</iframe>
+
+            </div>
+
+            <p class="download-link">
+                <i class="fa-solid fa-download"></i>
+                <a href="preparedness.pdf" download>
+                    Download Emergency Preparedness Guide
+                </a>
+            </p>
+
+        </section>
+
+
+        <!-- EVACUATION INFORMATION USING IFRAME -->
+        <section id="evacuation" class="content-section">
+
+            <h2>
+                <i class="fa-solid fa-person-walking-arrow-right"></i>
+                Emergency Evacuation Information
+            </h2>
+
+            <p>
+                Learn about evacuation procedures and always
+                follow the official instructions of your
+                school SDRRM team and local authorities.
+            </p>
+
+            <div class="iframe-container">
+
+                <iframe
+                    src="https://ndrrmc.gov.ph/"
+                    title="NDRRMC Disaster Information"
+                    width="100%"
+                    height="550"
+                    loading="lazy">
+                </iframe>
+
+            </div>
+
+            <p>
+                If the page cannot be displayed,
+                <a href="https://ndrrmc.gov.ph/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    click here to visit NDRRMC directly.
+                </a>
+            </p>
+
+        </section>
+
+
+        <!-- TRUSTED DISASTER INFORMATION WEBSITES -->
+        <section id="websites" class="content-section">
+
+            <h2>
+                <i class="fa-solid fa-globe"></i>
+                Trusted Disaster Information Websites
+            </h2>
+
+            <p>
+                Visit these official organizations for
+                reliable weather updates, disaster information,
+                emergency assistance, and safety guidelines.
+            </p>
+
+            <ul class="website-list">
+
+                <li>
+                    <i class="fa-solid fa-cloud-sun"></i>
+                    <a href="https://www.pagasa.dost.gov.ph/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        PAGASA - Weather and Typhoon Updates
+                    </a>
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-earth-asia"></i>
+                    <a href="https://phivolcs.dost.gov.ph/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        PHIVOLCS - Earthquake and Volcano Updates
+                    </a>
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-building-shield"></i>
+                    <a href="https://ndrrmc.gov.ph/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        NDRRMC - National Disaster Risk Reduction
+                    </a>
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-hand-holding-medical"></i>
+                    <a href="https://redcross.org.ph/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Philippine Red Cross - Safety and Emergency Info
+                    </a>
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-hands-helping"></i>
+                    <a href="https://www.dswd.gov.ph/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        DSWD - Disaster Assistance and Relief
+                    </a>
+                </li>
+
+            </ul>
+
+        </section>
+
+
+        <!-- STUDENT EMERGENCY PREPAREDNESS SURVEY -->
+        <section id="survey" class="content-section">
+
+            <h2>
+                <i class="fa-solid fa-clipboard-list"></i>
+                Student Emergency Preparedness Survey
+            </h2>
+
+            <p>
+                Answer the following questions to assess
+                your knowledge and preparedness during
+                emergencies.
+            </p>
+
+            <form class="survey-form"
+                  action="#survey"
+                  method="get">
+
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name"
+                       placeholder="Enter your name">
+
+                <label for="grade">Grade:</label>
+                <input type="text" id="grade" name="grade"
+                       placeholder="Enter your grade">
+
+                <label for="section">Section:</label>
+                <input type="text" id="section" name="section"
+                       placeholder="Enter your section">
+
+                <h3>Earthquake Preparedness</h3>
+
+                <p>
+                    Does anyone in your home require
+                    special medical assistance?
+                </p>
+
+                <label>
+                    <input type="radio"
+                           name="medical_assistance"
+                           value="Yes">
+                    Yes
+                </label>
+
+                <label>
+                    <input type="radio"
+                           name="medical_assistance"
+                           value="No">
+                    No
+                </label>
+
+                <h3>Fire Safety</h3>
+
+                <p>
+                    Do you know how to properly use
+                    a fire extinguisher?
+                </p>
+
+                <label>
+                    <input type="radio"
+                           name="fire_safety"
+                           value="Yes">
+                    Yes
+                </label>
+
+                <label>
+                    <input type="radio"
+                           name="fire_safety"
+                           value="No">
+                    No
+                </label>
+
+                <h3>Typhoon Preparedness</h3>
+
+                <label for="family-plan">
+                    Do you have an emergency plan with your family?
+                </label>
+
+                <textarea id="family-plan"
+                          name="family_plan"
+                          rows="3"
+                          placeholder="Write your answer here...">
+                </textarea>
+
+                <h3>Flood Preparedness</h3>
+
+                <label for="flood-plan">
+                    Do you know where to go during a flood?
+                </label>
+
+                <textarea id="flood-plan"
+                          name="flood_plan"
+                          rows="3"
+                          placeholder="Write your answer here...">
+                </textarea>
+
+                <h3>Emergency Evacuation</h3>
+
+                <p>
+                    Do you know your designated evacuation
+                    route from your classroom?
+                </p>
+
+                <label>
+                    <input type="radio"
+                           name="evacuation_route"
+                           value="Yes">
+                    Yes
+                </label>
+
+                <label>
+                    <input type="radio"
+                           name="evacuation_route"
+                           value="No">
+                    No
+                </label>
+
+                <button type="submit">
+                    <i class="fa-solid fa-paper-plane"></i>
+                    Submit Survey
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <h3>SCHOOL SDRRM</h3>
+
+        <p>
+            Preparedness Today, Safety Tomorrow.
+        </p>
+
+        <p>
+            Together, we can build a safer and
+            disaster-resilient school community.
+        </p>
+
+        <p class="copyright">
+            &copy; 2026 SCHOOL SDRRM. All Rights Reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>

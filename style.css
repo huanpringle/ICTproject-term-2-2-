@@ -1,0 +1,352 @@
+body {
+    background-color: FloralWhite;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    margin: 30px;
+    padding: 20px;
+}
+
+.club-intro h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+.club-intro h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.club-intro p {
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: auto;
+    background-color: LavenderBlush;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.kaye-section {
+    background-color: #FFF9F2;
+    border: 2px solid #E8D9F5;
+    border-radius: 15px;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 850px;
+    text-align: center;
+    font-family: "Comic Sans MS", Arial, sans-serif;
+}
+
+.club-logo {
+    width: 250px;
+    max-width: 90%;
+    height: auto;
+    display: block;
+    margin: 15px auto;
+}
+
+.english-frame {
+    width: 100%;
+    max-width: 600px;
+    height: 300px;
+    border: 3px solid #DCC9F2;
+    border-radius: 12px;
+    background-color: white;
+    margin-top: 15px;
+}
+
+.kaye-section a {
+    color: #9370DB;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.kaye-section a:hover {
+    color: #E88BB5;
+    text-decoration: underline;
+}
+
+.zyron-wrapper {
+    font-family: 'Trebuchet MS', 'Arial', sans-serif;
+    background-color: #e0f2fe; /* Soft blue */
+    background-image: radial-gradient(#bae6fd 1.5px, transparent 1.5px);
+    background-size: 24px 24px;
+    color: #4a4458;
+    padding: 40px 20px;
+    margin: 20px auto;
+    max-width: 850px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.stationery-card {
+    background-color: #fffdf7; /* Cream */
+    max-width: 620px;
+    width: 100%;
+    padding: 35px 45px;
+    border-radius: 20px;
+    border: 4px dashed #f9a8d4; /* Pastel pink dashed border */
+    box-shadow: 0 10px 25px rgba(192, 132, 252, 0.15); /* Soft light purple shadow */
+    position: relative;
+}
+
+.stationery-card h2 {
+    font-family: 'Comic Sans MS', 'Trebuchet MS', cursive, sans-serif;
+    color: #7e22ce; /* Deep purple text for readability */
+    background-color: #f3e8ff; /* Light purple banner */
+    font-size: 26px;
+    text-align: center;
+    padding: 12px 20px;
+    border-radius: 15px;
+    border: 2px solid #d8b4fe;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+.stationery-card ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.stationery-card li {
+    font-family: 'Georgia', serif; /* Classic English classroom book font */
+    font-size: 17px;
+    line-height: 1.7;
+    background-color: #ffffff; /* White note strips */
+    margin-bottom: 12px;
+    padding: 10px 16px;
+    border-radius: 12px;
+    border-left: 6px solid #f472b6; /* Pastel pink accent tab */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.04);
+    transition: transform 0.2s ease;
+}
+
+.stationery-card li:hover {
+    transform: translateX(5px);
+}
+
+.stationery-card li b {
+    font-family: 'Comic Sans MS', 'Arial', sans-serif;
+    color: #db2777;
+    background-color: #fce7f3;
+    padding: 2px 6px;
+    border-radius: 6px;
+}
+
+.stationery-card li i {
+    font-family: 'Trebuchet MS', sans-serif;
+    color: #2563eb;
+    background-color: #dbeafe;
+    padding: 2px 6px;
+    border-radius: 6px;
+    font-style: italic;
+    font-weight: bold;
+}
+
+.stationery-card .footer {
+    text-align: center;
+    color: #7e22ce;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.schedule-section {
+    font-family: Arial, sans-serif;
+    background-color: #eaf3ff;
+    text-align: center;
+    padding: 30px 20px;
+    margin: 20px auto;
+    max-width: 850px;
+    border-radius: 16px;
+}
+
+.schedule-section h1 {
+    color: #245b98;
+    font-size: 35px;
+    margin-bottom: 5px;
+}
+
+.schedule-section h2 {
+    color: #477db9;
+    margin-top: 5px;
+    margin-bottom: 25px;
+}
+
+.schedule-section table {
+    width: 90%;
+    margin: auto;
+    border-collapse: collapse;
+    background-color: white;
+    border: 2px solid #245b98;
+}
+
+.schedule-section th {
+    background-color: #3979bb;
+    color: white;
+    padding: 15px;
+    border: 1px solid #245b98;
+}
+
+.schedule-section td {
+    padding: 12px;
+    border: 1px solid #245b98;
+    color: #243247;
+}
+
+.schedule-section tr:nth-child(even) {
+    background-color: #dcecff;
+}
+
+.schedule-section tr:hover {
+    background-color: #c4ddf7;
+}
+
+.schedule-section .footer {
+    color: #477db9;
+    font-weight: bold;
+    margin-top: 25px;
+}
+
+.venus-section {
+    background: linear-gradient(180deg, #fffdf9 0%, #f5f9ff 100%);
+    max-width: 850px;
+    margin: 20px auto;
+    padding: 30px;
+    border-radius: 16px;
+    border: 2px solid #d7c4f3;
+    box-shadow: 0 4px 14px rgba(147, 112, 219, 0.12);
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    color: #4a4458;
+}
+
+.venus-section h2 {
+    font-family: Georgia, "Comic Sans MS", serif;
+    color: #8a5cc7;
+    background-color: #ffeef5;
+    display: inline-block;
+    padding: 6px 18px;
+    border-radius: 20px;
+    border: 1.5px dashed #e6b8cf;
+    margin-bottom: 14px;
+}
+
+.venus-section p {
+    font-family: Arial, sans-serif;
+    color: #4a5d78;
+    background-color: #ffffff;
+    padding: 12px 18px;
+    border-radius: 12px;
+    border-left: 4px solid #9ec5ff;
+}
+
+.venus-section embed {
+    width: 100%;
+    height: 600px;
+    margin-top: 16px;
+    border-radius: 12px;
+    border: 3px solid #e6d6f5;
+    background-color: #ffffff;
+    box-shadow: 0 3px 10px rgba(158, 197, 255, 0.25);
+}
+
+#english-resources {
+    background-color: #FFF0F5;
+    font-family: "Comic Sans MS", Arial, sans-serif;
+    max-width: 850px;
+    margin: 20px auto;
+    padding: 25px;
+    border: 3px solid #F4B6CC;
+    border-radius: 20px;
+    color: #765568;
+}
+
+#english-resources h2 {
+    color: #D66B96;
+    font-family: Georgia, serif;
+    font-size: 20px;
+    background-color: #FFE0EB;
+    padding: 10px;
+    border-radius: 12px;
+    border-left: 5px solid #E99AB8;
+}
+
+#english-resources a {
+    color: #C65383;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+#english-resources a:hover {
+    color: #E88BAE;
+    text-decoration: underline;
+}
+
+#english-resources hr {
+    border: 1px dashed #E9A7C0;
+    margin: 18px 0;
+}
+
+#english-resources center {
+    background-color: #FFE4EC;
+    padding: 15px;
+    border-radius: 15px;
+}
+
+#english-resources b {
+    color: #C45D89;
+}
+
+.registration {
+    background-color: lightyellow;
+    max-width: 850px;
+    margin: 20px auto;
+    padding: 25px;
+    border: 2px solid #e6c3e6;
+    border-radius: 16px;
+}
+
+.registration form {
+    max-width: 450px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.registration input[type="text"],
+.registration input[type="email"],
+.registration select,
+.registration textarea {
+    width: 100%;
+    padding: 8px 10px;
+    margin-top: 5px;
+    border: 1.5px solid purple;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+    background-color: #ffffff;
+}
+
+.registration button {
+    background-color: purple;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    margin: 5px;
+    border-radius: 12px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.registration button[type="reset"] {
+    background-color: pink;
+    color: purple;
+}
+
+.registration hr {
+    border: 1px solid pink;
+    margin: 15px 0;
+}
